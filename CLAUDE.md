@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Commands
 
-No tests, linter, or build step exist (pytest/CI are roadmap items only).
+Run the tests with `pip install pytest && pytest -q` (GitHub Actions runs them on every push). There is no linter or build step.
 
 ```bash
 bash setup.sh                      # apt python3-venv, creates ./venv, installs fastapi uvicorn psutil twisted; prints 2 API keys
