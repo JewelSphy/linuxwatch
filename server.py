@@ -16,6 +16,7 @@ import detect
 import fleet_alerts
 import activity
 import security
+import explain
 
 
 MAX_BATCH = 1000
@@ -43,6 +44,7 @@ app.include_router(detect.router)
 app.include_router(fleet_alerts.router)
 app.include_router(activity.router)
 app.include_router(security.router)
+app.include_router(explain.router)
 
 init_server_db()
 

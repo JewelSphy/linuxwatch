@@ -38,3 +38,8 @@ if config.has_section("api_keys"):
       API_KEYS[key.strip()] = host.strip()
 # protects rule editing in the dashboard; empty = anyone who can open the dashboard may edit
 ADMIN_TOKEN = config.get("dashboard", "admin_token", fallback="").strip()
+
+# local Ollama server used by explain.py
+LLM_URL = config.get("llm", "url", fallback="http://localhost:11434").rstrip("/")
+LLM_MODEL = config.get("llm", "model", fallback="llama3.2")
+LLM_TIMEOUT = config.getfloat("llm", "timeout", fallback=60)
